@@ -1,0 +1,8 @@
+# lfw:start
+/lfw/.venv/
+/lfw/**/node_modules/
+/lfw/runtime/selections/
+/lfw/**/__pycache__/
+/lfw/**/*.py[cod]
+/loomforwork-install.log
+# lfw:end
