@@ -1,0 +1,172 @@
+{
+  "format_version": 1,
+  "harness_version": "0.2.0",
+  "integrations": [
+    "AGENTS.md",
+    ".gitignore",
+    ".codex/config.toml",
+    ".codex/hooks.json",
+    "package.json"
+  ],
+  "managed_files": {
+    "LICENSE": "sha256:56166cae13d444cec2f7f2092f5c43ba7d80b7b733978d3cb79c0da121d1dbae",
+    "bin/harness-configure-worktree": "sha256:169014f98a002bb3e0512423193ee8c92eb1978aa6d7a875e678ab87c9dfac9d",
+    "bin/harness-control-center": "sha256:3ac72a7658e4c38118825116d326c32b732f7313e9ef80a1be4227d18b3634a8",
+    "bin/harness-memory": "sha256:87feda4889c3b6978ec6739035842e43e411810b880071e2936ca0930c9b59d0",
+    "bin/harness-post-tool-use": "sha256:b2de8ccadb8a563f69429f970a38856b1577d1668011fe172239e3d2710e27bd",
+    "bin/harness-pre-tool-use": "sha256:6e7f837b2c3d71077c228ae3c631f211a4208dd1b4b675b88b86885b29c9380e",
+    "bin/harness-pre-tool-use-config": "sha256:ed9dfc70598fbb3f699a695dfa367a707d29e0a5d5926a6d73615da0cece1fe4",
+    "bin/harness-stop": "sha256:21d050a2d9ad56bb964b7b6d95dda9d5589840a5158df278dce9b6a4b7c374e4",
+    "bin/harness-user-prompt-submit": "sha256:8ac47a74bc7ce5af883161fa5d0679ee82eab7bc27e1bdd5bece0ee6036c1f1b",
+    "bin/harness-verify-install": "sha256:1cbc1e1bfcee743bb9c7199d61fecc453bfa894baf8ab8a59bb7d0aed8d09830",
+    "bin/orca-harness-state": "sha256:612c0ac58ba7a065557dd205ccb15cdaab98183e9b712d9e2a0e79a4d0b5c8e5",
+    "docs/draft-work-items.md": "sha256:db77d79c1929145bd9ca1c81d0d07f47f20b7b6175bef25d8a2c149d724cab10",
+    "docs/feature-work-item-lifecycle-design.md": "sha256:7ae61791f147ec86a2407ddd0dec540614a9a285e3f69db5e15b2c5ed2073db1",
+    "docs/harness-overview.md": "sha256:21d75296aba6effb85f75ac345fdcf23af20f6e9267dcc82acc39d6b673e065a",
+    "docs/implementation-units.md": "sha256:26f6e3032a25333983964220d169493cb5db7137b31db2cad7fd54ab0b982ecf",
+    "docs/long-term-memory-schema.html": "sha256:e571a9cab050eedd8528d6464a2cff5cf1a0ea4ff3af6999ab9d40ab7737683d",
+    "docs/long-term-memory.html": "sha256:b7489f204cad45779475c7799e82dd16536e27fb616e1c67398d2c2836257931",
+    "docs/mcp-state-store-functions.html": "sha256:8826fecfec5622e7a5942d7c8da75cccd848b9a027e3d60bcb157038ea249a7f",
+    "docs/single-request-pipeline.html": "sha256:47b2df8a0a8f6e17f765172511e465abcf198f83e0502297b136b2317a10c95f",
+    "docs/state-store.html": "sha256:189868211e649aa12d166ec0b816b9a17ee97ff8fc5dd14b1489a717b5423178",
+    "pyproject.toml": "sha256:7a46a3fde7275938a38dd08219e69c8c26a7e45bba115d23d54555dd1f10759d",
+    "schema-fingerprints.json": "sha256:4532a24ef1adb88f74003ddd545518998c05d9d992f7028472c6255b7844435a",
+    "schema.sql": "sha256:cbb64d14d81f8d8bcdc25ef90609eea51cbde677001023af4a1fd4457ab19b5b",
+    "skills/UPSTREAM.md": "sha256:45bc4a28d4535298605d9c4248e14f217dbda17ea8837c999f73bd923034b42d",
+    "skills/extract-features/LICENSE": "sha256:dc4ece5b3bcf802f87aabfd35c4568119497f749ca74e617f24cf0cdd184fdea",
+    "skills/extract-features/SKILL.md": "sha256:8d795a04e9bec53ea018baa4e09cea7d49e43a8491e0bfad728728b9d3602ff5",
+    "skills/memory-finalize/SKILL.md": "sha256:318dd562b50e9ec48545386eb436afcd31e7f37bb04e78ddc63f3e093c455602",
+    "skills/memory-finalize/references/memory-model.md": "sha256:954ad92647314fee7d435254fb1ad6624b90d24dee6eeeea82ae80c037cc29cc",
+    "skills/memory-finalize/references/scoring.md": "sha256:89805c6613ca028ec556a5a0b9d02442439fde8b5c942a448eb52ec399c3368f",
+    "skills/mvp-to-prd/LICENSE": "sha256:dc4ece5b3bcf802f87aabfd35c4568119497f749ca74e617f24cf0cdd184fdea",
+    "skills/mvp-to-prd/SKILL.md": "sha256:1f209002f22cb6fb2c3d9613a36ac38b9c58b50bcc771057ebcc82152d5e763e",
+    "skills/verify-prd/LICENSE": "sha256:dc4ece5b3bcf802f87aabfd35c4568119497f749ca74e617f24cf0cdd184fdea",
+    "skills/verify-prd/SKILL.md": "sha256:fbb9b9d5973cfca36381bd76b480fc7071a3783c5bd8a2cfc2614c3a59528707",
+    "skills/work-finish/SKILL.md": "sha256:d6dfd3b09af3851b0fefb4997334051d03d7b323c09d24b5c5c7ff31cd4c8f56",
+    "skills/work-item-create/SKILL.md": "sha256:fef474b539f6bb6983ea00204fa73159c2306d8cd55c49f714ed47daff0160a0",
+    "skills/work-item-create/agents/openai.yaml": "sha256:4a577a72cf93cb9d3a34cf1761a004fa0ac7c00415abeee63e40600e437bfa69",
+    "skills/work-start/SKILL.md": "sha256:bbaf9e45bcd9241b10b2f1a343ec0c77114ff7d2de6c288a32b7534163a4540b",
+    "src/__init__.py": "sha256:3c84f9a18011bc42fe7849655df476c0eb3b7c6ed06d02755c254302adca15b1",
+    "src/harness/__init__.py": "sha256:96a4661a729bbb67815f83eef520edad9698daeea05e5af7a1d32a46edd58974",
+    "src/harness/auto_run.py": "sha256:2321ecd43cbdab2e9744aaa38735a60cda602b2142dcd245bf2e8ccf73fbc43c",
+    "src/harness/auto_run_publish.py": "sha256:4836095512c77f8bc2a25b2f1e060b66f9aa5290eb99a17875ed750dad87d8ef",
+    "src/harness/control_center/__init__.py": "sha256:6cfc20dd6e95c00026fd36729792813c701f9029123b7566bc6d04a15cd0cec0",
+    "src/harness/control_center/app.py": "sha256:2669cb7e5becffa59b004d3e9cca33520286833688aa75608cda47c796e7b907",
+    "src/harness/control_center/auto_run_api.py": "sha256:1ee8de6b724c6f767211f90929179f791528c1abbec47951ef9ab5e9a96dee72",
+    "src/harness/control_center/codex_models.py": "sha256:7d48041a3c8bfb6285d924dc771766392c36a7a8e1e404b1ceed5550883a1222",
+    "src/harness/control_center/features_api.py": "sha256:a347551fe9a0d7872e52a53a92ae8aa36f619baf5df6006e8c35e03ac2e9832b",
+    "src/harness/control_center/memory_graph_api.py": "sha256:03ec268e947ef1ffefce0a2448e47553202e23d1d8eeb93e08e44cb17b584e33",
+    "src/harness/control_center/overview_api.py": "sha256:c790f2daf6300021635f49d9d2a533379c1d46bf41ecf323fcd9587a91ae454c",
+    "src/harness/control_center/runs_api.py": "sha256:7df1fa6b8bc20a2cae112057642e684904c93d8e79b6477dbf2a49b9ecc6e01f",
+    "src/harness/control_center/selection_api.py": "sha256:612879c306ee9443acb62d23e6c1f9e271556dda9900ddab944ff74cc8467970",
+    "src/harness/control_center/server.py": "sha256:2ce6494244b489a453b7048ee0b3f3883881071e53e8fb0d6fdb38cd362df0d5",
+    "src/harness/control_center/static/app.js": "sha256:50b524f2bf0913ef36c26350e43880c522bb8dbcc0fc770017226922cb216d83",
+    "src/harness/control_center/static/auto-run.css": "sha256:bea82681bf7f012aade3609bd01fbd8aa1c63f65cb7596d98a96f1e0d24b071f",
+    "src/harness/control_center/static/auto-run.js": "sha256:30b0e59fa64764eb24f783b50570b590081b5ead2c6b5948d56838e65d88b28b",
+    "src/harness/control_center/static/features.css": "sha256:82a8cf315e57c8a435fe750e8e253936933982eef02effc55e9157a4be9dcbf5",
+    "src/harness/control_center/static/features.js": "sha256:3d50632dce07d7a0dbe7f45fe6d6c142535a66babbb4b2024f6d864cb4a0e8dc",
+    "src/harness/control_center/static/index.html": "sha256:14bfca73ff889256a60e5a9441f972f17e1aa09190fc60e5f7ece3c667eb3806",
+    "src/harness/control_center/static/loomforwork-favicon.png": "sha256:ffbcba387b8cfc4eb4b602c164cb16c1966defe0bfeeaadd16b1aafd53141435",
+    "src/harness/control_center/static/loomforwork-logo.png": "sha256:cdbfc297137da5b93e40cf889917972c7d3e4756533838fdb98062190c6efc4f",
+    "src/harness/control_center/static/memory-graph.css": "sha256:d3d4a54a71e988bc90ad775c7fa65f2dfdcf506085aa088c4028700d56e67f01",
+    "src/harness/control_center/static/memory-graph.js": "sha256:c0cf9007b6ec5ae41559094e5e23bc0895be56a5dd9830dbdbd9968f849cf01a",
+    "src/harness/control_center/static/openai-blossom.svg": "sha256:75c1e9fffa5e8c437bec1d67197a73992bca45d166c6ff23215185dea8fae92a",
+    "src/harness/control_center/static/selection-picker.css": "sha256:5ba258a88da47cbbfa42cb99a6d5b40adeb85dfb3f47216196a0cdbda2d52ede",
+    "src/harness/control_center/static/selection-picker.js": "sha256:790b9d2a668c345175fcb31e5aeca4404ee576918aac05298579614e88e47cc6",
+    "src/harness/control_center/static/styles.css": "sha256:a03e84d5f8a0117861c808c2039799334182acaa87c80afb283f780c55a78802",
+    "src/harness/control_center/work_items_api.py": "sha256:b5348b65e29eea0433aa51ad7a8eb28262f842b5893a12bf8dc0aa9f2f2327c6",
+    "src/harness/feature_registration.py": "sha256:58d60cd36f77716981391a1112cc4c0aa92d55b4eda31b8485bf425204d05b10",
+    "src/harness/hook_policy.py": "sha256:12ca30205a1ee823201f9314dce3c0b69673cee5ab6df9c1b5f6b52ebbc175d1",
+    "src/harness/hooks/__init__.py": "sha256:93584b6c6cf0d7c5ae11adb042284d741cab3c99d224919b4096611a16e09f82",
+    "src/harness/hooks/post_tool_use.py": "sha256:ad987f46ee5ef09a4b60a4861748f031d6603c2a035e21252a32d5abdd0b4749",
+    "src/harness/hooks/pre_tool_use.py": "sha256:0aef4fd06a1c1691de2fbb44e22026ecf0ae2528072b85be180b917965a32c60",
+    "src/harness/hooks/pre_tool_use_guard.py": "sha256:cfbed5b601f767da1fe9e9e2332a74f0f55378aedaab87ef6c43ffedc74746e8",
+    "src/harness/hooks/stop.py": "sha256:397b3840260feafa95c6231f321e5871837057a6dfb6ee9458009488007fa1b4",
+    "src/harness/hooks/ups_recovery.py": "sha256:6df888f039605bc947d1679dd1125acc00bd3b62954741234b84d22ba41ae3b1",
+    "src/harness/hooks/user_prompt_submit.py": "sha256:e5cf87605d8eba7c6ebd22b9527d681be0a760f94ed66cd2ec822dabb982dd29",
+    "src/harness/mcp_server.py": "sha256:2a058929f1042a5553d15d38c185cedf5e584729753ea5a8f30c21dbe466a685",
+    "src/harness/memory/cli.ts": "sha256:195b792889914999ad486f5c339c0aa275c50484f81b56d9b46a23d86dd68371",
+    "src/harness/memory/client.ts": "sha256:4313adc0fb642aa98d70534b59b364bd643cf6e31a03a6d0c43ec05457b0977a",
+    "src/harness/memory/finalize.ts": "sha256:96bcf2f547829997002f2250d17424dedd4149d3a76302a36989c3265ba2496e",
+    "src/harness/memory/inspect.ts": "sha256:26db90d64a77c8643fd57bd1bccbb0709d30ee5e65dee86490be397e58487d69",
+    "src/harness/memory/recall.ts": "sha256:d8226332789180e76ff69618334f75321e20e6c0603ab0b7d3c7757132eb6e18",
+    "src/harness/memory/types.ts": "sha256:97ac15de903f2cff0ca92a3b48b0087705029dc657a2d1bc7febe976fdd56954",
+    "src/harness/memory_mcp_server.py": "sha256:8bacc80758775c86bd261fd3d8ac72456652c77df7a73175a76dbf3403ccac79",
+    "src/harness/review_plans.py": "sha256:332f2ed490722f6082a5540f73f16c336e78bedaec15ee5c0f15ec0edfe8ff1c",
+    "src/harness/runtime_binding.py": "sha256:f5ceb5dc4817126bb585dd59e1453006d79c40fa4c43b31e074a28e2d489f67e",
+    "src/harness/settings-hash.mjs": "sha256:9ca24a2a748d6224713de309463918ca1a9b10a70da7a1c6442a9fd5398e5358",
+    "src/harness/shared_paths.py": "sha256:344a49ac354e5d25c4e60cff72792616fdee9007f3abde0338cb092a77acba0e",
+    "src/harness/state_store.py": "sha256:41b37527f1264393b8b575570c8cb128ab3a6432a7c88d556e7206cf091b8967",
+    "src/harness/work_item_picker.py": "sha256:0cc8d7f5081688c83756e56ad1a74e18a371b4417c48d87e597c30e0ebe550fd",
+    "uv.lock": "sha256:be18c4b506f1fc432dc7fc8873f16a3137849fa3eddd09eb80a2dcc356820eb9",
+    "vendor/memory-graph/LICENSE": "sha256:7e83cac5e49f91b1d10d4c20b46ad2fab4991d627473c3f1ccdd19e0b6eed366",
+    "vendor/memory-graph/UPSTREAM.md": "sha256:1c18e32f5940bb7b1d4fa069c263fa83e7ccbe02a3e6f757e990011a17026f5e",
+    "vendor/memory-graph/ts/bun.lock": "sha256:03e507c8c26dc0618d42f662574f7cc404955531e7a294d2c802fdb84a9b49b2",
+    "vendor/memory-graph/ts/package.json": "sha256:c4374de61b577d6192c92b34248aadb04286e487536c2263fd53bf1d456edf31",
+    "vendor/memory-graph/ts/src/backends/base.ts": "sha256:2ef4ce9e4f5c644068c2be396d929edf81877149660625c553179734ac1616e0",
+    "vendor/memory-graph/ts/src/backends/sqlite.ts": "sha256:21f1a287d331c5d8f3d34a6c8beee193e931a893fe7696ed6420d83efedde96d",
+    "vendor/memory-graph/ts/src/config.ts": "sha256:6edff4cf167c9bdc4db731a6fc82b6d71cd2a919588c0f2fe6b6155347f6e76d",
+    "vendor/memory-graph/ts/src/errors.ts": "sha256:79eb7d3e44926f064849e235e4a222ff443c97fdb0d77ab19ee505183b8a70a8",
+    "vendor/memory-graph/ts/src/models.ts": "sha256:73d2e0652147481d7bce881a1634e76592d7cf736fff2d8ced4ae3558774d3ee"
+  },
+  "installed_skills": {
+    "work-start": "sha256:209d085b74846b6df7e98b381ac14890f4e07ddc08ab09285c97314b893fed35",
+    "work-finish": "sha256:82f1f6ceb97984ff4083e0a30e5b9b9a04c507fe4bd6a5bafcc5980cc042bf1a",
+    "memory-finalize": "sha256:7c3c0712833e9c08c3e0930deaf16235837ca96fa6fa30cf982ef276b2026378",
+    "work-item-create": "sha256:ad61e3c3abc0f3fd790031e5925d9b50ffe5129adacc0d338c8e8dc07650b6e0",
+    "mvp-to-prd": "sha256:6e7f4b0b157ef05e4289d4a84feecebac417d4044fdf48bc0bf289c72961fed0",
+    "verify-prd": "sha256:d9d4e4823e21a0623b3c70d9887f87c5f706d24b8b9a5c9a6ff83d4afe8c7cc3",
+    "extract-features": "sha256:6f8c3415d1be65c254c8fea8dd67595ca8552c279e2cecbc9012c592a61be0c8"
+  },
+  "installed_skill_files": {
+    "work-start": [
+      "SKILL.md"
+    ],
+    "work-finish": [
+      "SKILL.md"
+    ],
+    "memory-finalize": [
+      "SKILL.md",
+      "references/memory-model.md",
+      "references/scoring.md"
+    ],
+    "work-item-create": [
+      "SKILL.md",
+      "agents/openai.yaml"
+    ],
+    "mvp-to-prd": [
+      "LICENSE",
+      "SKILL.md"
+    ],
+    "verify-prd": [
+      "LICENSE",
+      "SKILL.md"
+    ],
+    "extract-features": [
+      "LICENSE",
+      "SKILL.md"
+    ]
+  },
+  "dependency_directories": [
+    "lfw/.venv",
+    "lfw/vendor/memory-graph/ts/node_modules"
+  ],
+  "shared_hashes": {
+    "AGENTS.md": "sha256:025b562650cac7bf8133c653dfaa92c863ef06ff36445c60faf72b32d65f0879",
+    ".gitignore": "sha256:2f0572a6a00cec8bb424c7e005b0a9ab95f2361ec4d7b1ccc496a595dfaea935",
+    ".codex/hooks.json": {
+      "UserPromptSubmit": "sha256:b0486c2194e58d344a79a65d2501ddc84e42c5f33cfad85ac798ea30e0658d51",
+      "PostToolUse": "sha256:72f7a1bcd5a5486132ade73ffd2301a4b3cb5579c2996662f19f406b1598d0b9",
+      "Stop": "sha256:1c9b68d49e2bd47996653f7b1d77a699370645a2223d024ceaeb21ee33a0bfa4"
+    },
+    ".codex/config.toml": {
+      "harness-state": "sha256:1408c54aeeb7e14ab2fe0ae419e743c5a47e1413672e472d1225fab1be6f9177",
+      "harness-memory": "sha256:72465bd1b21d2b0a2ed9c7aea60f075320cb45da039ef2f2afbb464ffc9a2415"
+    },
+    "package.json": {
+      "console": "sha256:3b3ea68f93d5b96bbe3005382fea65338e9061dec1ed4e1b20808c1443177d8e",
+      "verify:install": "sha256:a2bb0ccd135403e45a25a1eb3b05e34983c0d8d03430e946d7e9a00c2b3f13d0",
+      "worktree:setup": "sha256:3ba12e8f44138d5d1d9ce382c9bb3ca60683ab2ff775d917e4d0e0e96d8869a0"
+    }
+  }
+}
